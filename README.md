@@ -4,7 +4,7 @@ A simple command-line expense tracker application built using Python.
 
 ## About the Project
 
-Expense Tracker is a beginner-friendly Python application where users can add, view, and summarize their daily expenses.
+Expense Tracker is a beginner-friendly Python application that allows users to add, view, and manage their daily expenses.
 
 This project demonstrates Python programming concepts such as:
 
@@ -30,6 +30,8 @@ This project demonstrates Python programming concepts such as:
 - JSON
 
 ## Project Structure
+
+```
 expense-tracker-python/
 │
 ├── src/
@@ -43,20 +45,31 @@ expense-tracker-python/
 │
 ├── README.md
 └── LICENSE
+```
 
 ## How to Run
 
 Clone the repository:
 
+```bash
 git clone https://github.com/Indhureddie/expense-tracker-python.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd expense-tracker-python
+```
 
 Run the program:
 
+```bash
 python src/expense_tracker.py
+```
 
 ## Output Screenshot
 
-[Expense Tracker Output](https://github.com/Indhureddie/expense-tracker-python/blob/main/screenshots/expense_tracker_output.png)
+![Expense Tracker Output](screenshots/expense_tracker_output.png)
 
 ## Future Improvements
 
